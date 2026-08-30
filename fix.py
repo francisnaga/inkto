@@ -1,5 +1,7 @@
 import re
 
+import utils.transport
+import utils.session
 def fix_file(filepath, patterns):
     with open(filepath, 'r', encoding='utf-8') as f: c = f.read()
     for p, r in patterns:

@@ -632,11 +632,11 @@ export default function LandingPage() {
                 </div>
 
                 <div style={{ display: 'flex', gap: '14px', alignItems: 'center', flexWrap: 'wrap' }}>
-                    <Link href="/terms.html" style={{ color: T.ink3, textDecoration: 'none' }}>Terms</Link>
+                    <Link href="/terms" style={{ color: T.ink3, textDecoration: 'none' }}>Terms</Link>
                     <span>&middot;</span>
-                    <Link href="/privacy.html" style={{ color: T.ink3, textDecoration: 'none' }}>Privacy</Link>
+                    <Link href="/privacy" style={{ color: T.ink3, textDecoration: 'none' }}>Privacy</Link>
                     <span>&middot;</span>
-                    <Link href="/accuracy.html" style={{ color: T.ink3, textDecoration: 'none' }}>AI Accuracy</Link>
+                    <Link href="/accuracy" style={{ color: T.ink3, textDecoration: 'none' }}>AI Accuracy</Link>
                 </div>
 
                 <div style={{ display: 'flex', gap: '10px', alignItems: 'center', flexWrap: 'wrap' }}>
@@ -671,7 +671,7 @@ export default function LandingPage() {
                 </div>
 
                 <span style={{ color: T.ink4, fontSize: '11px', flex: '1 1 100%', marginTop: '4px' }}>
-                    Handwriting OCR &middot; Affidavit Transcription &middot; Legal Document Converter &middot; Scan to Word
+                    Handwriting OCR &middot; Cursive to Text &middot; Audio &amp; Voice Note Transcription &middot; Affidavit Transcription &middot; Igbo &amp; English &middot; Scan to Word (.docx)
                 </span>
             </footer>
         </div>
